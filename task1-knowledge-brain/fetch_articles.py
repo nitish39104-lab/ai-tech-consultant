@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 
 URLS = Path("data/urls.json")
 OUT = Path("data/articles")
-LIMIT = 10
+LIMIT = None
 DELAY = 1.5  # seconds between requests
 AGENT = "KnowledgeBrain-StudentProject/0.1"
 
