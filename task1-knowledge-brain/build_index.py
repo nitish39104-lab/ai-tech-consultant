@@ -53,3 +53,5 @@ for path in Path("data/articles").glob("*.json"):
                    (article["title"], heading, text, article["url"]))
 db.commit()
 print("Chunks:", db.execute("SELECT COUNT(*) FROM chunks").fetchone()[0])
+from experts import index_all
+index_all()

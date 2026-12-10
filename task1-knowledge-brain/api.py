@@ -35,3 +35,5 @@ async def query(body: Question) -> dict:
     except Exception:
         logging.exception("query failed")
         raise HTTPException(503, "Answer service unavailable")
+from experts import router
+app.include_router(router)
