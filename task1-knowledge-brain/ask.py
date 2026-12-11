@@ -1,17 +1,14 @@
 import asyncio
 import json
-import os
 import re
 import sqlite3
 import sys
 from pathlib import Path
 
-from dotenv import load_dotenv
-from google import genai
 from pydantic import BaseModel
 
-load_dotenv()
-MODEL = os.getenv("MODEL", "gemini-flash-latest")
+from llm import complete
+
 STOP = {"how", "do", "i", "a", "an", "the", "to", "can", "is", "my", "of", "in", "what", "are", "for"}
 
 SYSTEM = """You answer customer questions using only the numbered sources.
@@ -39,22 +36,10 @@ def search(question: str, limit: int = 6) -> list[tuple[str, str, str]]:
 
 async def ask(question: str) -> dict:
     from hybrid import hybrid_search
+
     rows = hybrid_search(question)
     sources = "\n\n".join(f"[{i}] {title}\n{text}" for i, (title, _, text) in enumerate(rows, 1))
-
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    response = await client.aio.models.generate_content(
-        model=MODEL,
-        contents=f"Sources:\n{sources}\n\nQuestion: {question}",
-        config={
-            "system_instruction": SYSTEM,
-            "response_mime_type": "application/json",
-            "response_schema": Answer,
-        },
-    )
-    result = response.parsed
-    if result is None:
-        raise RuntimeError("The model returned no valid answer")
+    result = await complete(SYSTEM, f"Sources:\n{sources}\n\nQuestion: {question}", Answer)
 
     urls = {rows[i - 1][1] for i in result.source_ids if 0 < i <= len(rows)}
     answered = result.answered and bool(urls)  # no citation means not answered
