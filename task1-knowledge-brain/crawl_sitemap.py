@@ -37,7 +37,7 @@ async def read_sitemap(client: httpx.AsyncClient, url: str) -> list[Page]:
 
 async def main() -> None:
     headers = {"User-Agent": "KnowledgeBrain-StudentProject/0.1"}
-    async with httpx.AsyncClient(headers=headers, timeout=30, follow_redirects=True) as client:
+    async with httpx.AsyncClient(headers=headers, timeout=30, follow_redirects=True, transport=httpx.AsyncHTTPTransport(retries=3)) as client:
         pages = await read_sitemap(client, SITEMAP_URL)
 
     unique = {page["url"]: page for page in pages}  # removes duplicates

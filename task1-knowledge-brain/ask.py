@@ -38,7 +38,8 @@ def search(question: str, limit: int = 6) -> list[tuple[str, str, str]]:
 
 
 async def ask(question: str) -> dict:
-    rows = search(question)
+    from hybrid import hybrid_search
+    rows = hybrid_search(question)
     sources = "\n\n".join(f"[{i}] {title}\n{text}" for i, (title, _, text) in enumerate(rows, 1))
 
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
