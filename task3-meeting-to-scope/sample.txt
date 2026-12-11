@@ -1,0 +1,5 @@
+Client: Honestly the search on our directory isn't great. People can't find vendors.
+Consultant: What would they want to filter by?
+Client: City for sure. Maybe ratings, not sure yet.
+Client: Also we want our Facebook link in the footer.
+Client: And it should look better on phones. We need it before the March event.
