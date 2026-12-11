@@ -1,0 +1,22 @@
+[
+  { "id": "E01", "kind": "refund", "body": "I was charged twice this month. Please refund one payment." },
+  { "id": "E02", "kind": "how_to", "body": "How do I add our Facebook page to the website footer?" },
+  { "id": "E03", "kind": "how_to", "body": "Hello, we rebranded last week. Where do I swap the old logo for the new one?" },
+  { "id": "E04", "kind": "how_to", "body": "I have around 300 members in an Excel sheet. Whats the easiest way to get them all onto the site?" },
+  { "id": "E05", "kind": "how_to", "body": "Need an info@ address for our domain. Can you tell me the steps?" },
+  { "id": "E06", "kind": "troubleshooting", "body": "None of our members got the welcome email since yesterday. I checked spam too." },
+  { "id": "E07", "kind": "troubleshooting", "body": "People click Join, fill everything in, and then the page just sits there spinning." },
+  { "id": "E08", "kind": "troubleshooting", "body": "pics on listing pages are blank on mobile, fine on laptop. pls help" },
+  { "id": "E09", "kind": "refund", "body": "I cancelled in October but my card was billed again on the 1st. I want that amount back." },
+  { "id": "E10", "kind": "refund", "body": "I picked the yearly plan by mistake, I only wanted monthly. Can this be reversed?" },
+  { "id": "E11", "kind": "refund", "body": "We tried it for a week and it isn't for us. Please close the account and return the payment." },
+  { "id": "E12", "kind": "complaint", "body": "It has been four days and nobody has bothered to reply. This is not what we pay for." },
+  { "id": "E13", "kind": "complaint", "body": "After your latest update our homepage layout is a mess and clients are noticing. Very unhappy." },
+  { "id": "E14", "kind": "complaint", "body": "This is the second time I am explaining the same problem to your team. Does anyone read these?" },
+  { "id": "E15", "kind": "quote", "body": "What would you charge to redesign our directory homepage to match our brochure?" },
+  { "id": "E16", "kind": "quote", "body": "We have an old WordPress directory with 2000 listings. Roughly what budget should we keep aside to move it over?" },
+  { "id": "E17", "kind": "project", "body": "We'd like visitors to book appointments with members directly from their profile. Is that something you could build for us?" },
+  { "id": "E18", "kind": "project", "body": "Our search isn't great. People should be able to filter by city and rating. Can we get this done?" },
+  { "id": "E19", "kind": "follow_up", "body": "Just checking on the ticket I raised last Tuesday. Any news?" },
+  { "id": "E20", "kind": "follow_up", "body": "You said the checkout fix would be live by Friday. Is it done?" }
+]
