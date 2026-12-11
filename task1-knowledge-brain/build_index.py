@@ -55,3 +55,6 @@ db.commit()
 print("Chunks:", db.execute("SELECT COUNT(*) FROM chunks").fetchone()[0])
 from experts import index_all
 index_all()
+
+from images import index_images
+index_images()
