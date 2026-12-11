@@ -1,0 +1,3 @@
+Client: About the filters, forget ratings completely. City is enough.
+Client: Also, can visitors book appointments with vendors online?
+Client: The event moved, so we now need it by February.
