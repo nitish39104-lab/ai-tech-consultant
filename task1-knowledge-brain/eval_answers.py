@@ -33,6 +33,7 @@ async def main() -> None:
             else:  # must refuse
                 passed = not reply["answered"]
             answer = reply["answer"]
+            passed = passed and not answer.rstrip().endswith(":")
         except Exception as error:
             passed, answer = False, f"ERROR {error!r}"
         seconds = round(time.perf_counter() - start, 1)
@@ -47,3 +48,4 @@ async def main() -> None:
 
 
 asyncio.run(main())
+
