@@ -2,3 +2,5 @@
 .env
 
 node_modules/
+
+task2-inbox-agent/data/
