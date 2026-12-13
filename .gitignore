@@ -4,3 +4,6 @@
 node_modules/
 
 task2-inbox-agent/data/
+
+task1-knowledge-brain/data/
+__pycache__/
