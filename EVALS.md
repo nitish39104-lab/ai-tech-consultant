@@ -77,3 +77,6 @@ PENDING: no Claude API key was available when these tests were run.
 - Only about 30 screenshots are described.
 - Emails E21 to E50 were drafted with AI assistance (to be rewritten by me).
 
+
+### Meeting B review
+The model drafted the shipping email for the client instead of the customer, invented a card form with CVV fields, and called the payment item an existing setting before the client had chosen a provider. A person caught all three before approval. The model draft is saved next to the corrected proposal.
