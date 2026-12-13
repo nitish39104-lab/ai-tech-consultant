@@ -42,7 +42,32 @@ A risky miss means an email that needs a human was labelled as safe.
 PENDING: draft quality, edit rate and the 20-in-a-row rule need real review sessions.
 
 ## Task 3: Meeting to Scope
-PENDING: no role-played meeting transcripts have been run yet. Only a short sample transcript was used to check that the pipeline runs.
+
+Transcripts: three role-play style conversations (Meeting A 28 lines, B 26 lines, C 23 lines, C is the follow-up to A). They were drafted with AI assistance, not recorded with a friend.
+
+### 29 checks on the three meetings (local model qwen2.5:7b)
+Raw score 26/29. One pass is a false positive ("price filter removal reported" matched the quote of a wrong item), so the true score is 25/29. I wrote the checks after seeing early outputs, so this is not a blind test.
+
+Failures:
+- Price range filter ("maybe") was not extracted from Meeting A, so a later removal of it could not be detected.
+- The online booking request was reported twice in the change report.
+- The city filter was wrongly reported as removed, although the client said "City is enough".
+
+Human review caught the wrong removal before approval. The system's own output was not trusted.
+
+### Prompt versions for the transcript analyst
+| Version | Result |
+|---|---|
+| v1 | 14 items, invented "March 2023", listed facts and asides (600 vendors, testing, budget) as requirements, nothing marked confirmed |
+| v2 | 8 items, no invented year, 4 confirmed, but deadline and budget were dropped |
+| v2.1 | deadline and budget lines are now extracted by plain text matching, quotes are checked sentence by sentence |
+
+### Estimates
+Meeting A first draft: 137 hours for a client who wanted to spend little, with invented criteria such as button sizes and SEO. I then capped tasks and criteria in the prompt. Estimates are model guesses with no human reference estimate, so they are not validated.
+
+### Other findings
+- Approval is enforced: sending an unapproved or edited proposal prints BLOCKED.
+- Meeting B (a candle shop) does not match the directory product, so its feasibility results are weak. A claim that UPI payments are an existing setting needs checking against its source.
 
 ## Claude comparison
 PENDING: no Claude API key was available when these tests were run.
@@ -51,3 +76,4 @@ PENDING: no Claude API key was available when these tests were run.
 - Local models are used instead of Claude so far.
 - Only about 30 screenshots are described.
 - Emails E21 to E50 were drafted with AI assistance (to be rewritten by me).
+
