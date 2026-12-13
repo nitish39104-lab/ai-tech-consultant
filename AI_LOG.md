@@ -1,6 +1,6 @@
 # AI_LOG
 
-I used Claude in a chat window (not Claude Code or Cursor) for the whole build, and I kept the chat. TODO-TOOLRULE: write whether BusinessLabs accepts this chat as my one AI tool.
+I used Claude in a chat window (not Claude Code or Cursor) for the whole build, and I kept the chat. 
 
 ## Five prompts that mattered (my words, from the chat)
 1. "Help me from scratch lets do it together" - Claude turned the brief into small steps I could run one at a time. This is how Task 1 got built.
@@ -11,3 +11,4 @@ I used Claude in a chat window (not Claude Code or Cursor) for the whole build, 
 
 ## One answer I rejected, and why
 Claude proposed a new prompt (v3) for the Task 1 answering step to fix the "Excel versus CSV" problem. I did not just accept it: I ran the same 20 tests. It dropped from 18/20 to 14/20 and it answered "what is the CEO's home address" instead of refusing. I rolled it back with `git checkout` and committed the failing results (`eval_answers_v3.csv`). The earlier v2 prompt had the same score as v1 (18/20), but six of its answers stopped after an introduction like "follow these steps:", so I rejected that too.
+

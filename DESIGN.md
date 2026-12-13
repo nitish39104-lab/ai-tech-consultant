@@ -32,7 +32,7 @@ Each step has one job and one output, but they are separate model calls in a pip
 
 ## Models
 Everything runs locally through Ollama: qwen2.5:7b for text, qwen2.5vl:3b for screenshots, bge-small for embeddings. I used local models because I had no Claude API credit during the build. I compared qwen2.5:3b and 7b on my first 20 emails: 15/20 with 2 risky misses against 19/20 with none, so I chose 7b. **Claude is not used yet.** `llm.py` has a Claude path (`LLM_PROVIDER=anthropic`) that I never tested, so this submission does not meet the rule that Claude sits at the centre.
-TODO-BUSINESSLABS: write here what BusinessLabs replied about Claude credits and the AI tool rule, or "no reply received".
+
 
 ## Features I dropped, and why
 - A Task 3 screen: I ran out of time and demonstrate it from the terminal.
@@ -48,7 +48,8 @@ TODO-BUSINESSLABS: write here what BusinessLabs replied about Claude credits and
 - Estimates are model guesses with no reference estimate. The first draft said 137 hours for a client who wanted to spend little.
 - The meeting about a candle shop does not match a directory help center, so its feasibility results are weak.
 - The 50 emails are partly AI-drafted and the three transcripts were drafted with AI help, not recorded with a friend.
-TODO-DISCLOSE: write which emails and transcripts you rewrote yourself.
+
 
 ## What I would build next
 Run the same tests with Claude and compare cost and speed. Describe every screenshot. Add a screen for Task 3. Rewrite the three meetings from real recorded role-plays. Test the auto-send rule with a long run of real reviewed emails.
+
