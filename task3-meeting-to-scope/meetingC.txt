@@ -1,0 +1,23 @@
+Consultant: Last week we talked about search, filters and mobile. Any changes?
+Client: Yes, a few. About the filters, forget price completely. City is enough, vendors did not like the price idea.
+Consultant: And ratings?
+Client: Also forget ratings. Just city.
+Consultant: Understood. What about the AI search idea?
+Client: Drop it. Too expensive for what it is.
+Consultant: Okay. Anything new?
+Client: Yes, one thing. Customers should be able to book appointments with vendors straight from the vendor page.
+Consultant: Online booking with time slots?
+Client: Yes, time slots and a confirmation email to both sides.
+Consultant: That is new work, outside what we discussed. Is it a must have?
+Client: It is important. I want it.
+Consultant: And the Facebook link in the footer still stands?
+Client: Yes, keep that. Mobile improvement also stays, especially the search results page.
+Consultant: Timing?
+Client: The event moved. Now we need everything by the end of February.
+Consultant: That is earlier than March.
+Client: Yes, sorry. Earlier, not later.
+Client: One more thing, can you also build us a mobile app for vendors? Just so you know.
+Consultant: That is a much larger project and would be quoted separately.
+Client: Okay, give me a price for it separately then.
+Consultant: Will do.
+Client: Thanks.

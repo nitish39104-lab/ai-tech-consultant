@@ -1,0 +1,136 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "Improve search functionality to show relevant results based on vendor name and city",
+      "quote": "People type a vendor name or a city and get random results. Customers complain they cannot find anyone near them.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the ability to filter search results based on vendor name and city. While there is information about location-based search and city-specific browse pages, it is not clear if the current system supports filtering by vendor name and city. The sources focus more on location-based features and search enhancements, but do not provide specific details on the required functionality.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000073931-global-website-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108125-api-reference-location-cities",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000682639-google-maps-api-features-functions-and-key-considerations"
+        ]
+      }
+    },
+    {
+      "id": "REQ-002",
+      "description": "Add location filtering",
+      "quote": "City for sure. Maybe price range too, I am not sure yet, some vendors would hate it.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly state that the product supports location filtering for searching members. However, they do mention features related to location such as the Multi-Location Add-On and detecting visitor locations. These features might be related to location filtering, but it is not clear if they fully support the requirement of adding location filtering for searching members.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000045203-detect-visitor-locations",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters"
+        ]
+      }
+    },
+    {
+      "id": "REQ-003",
+      "description": "Add ratings as a filter",
+      "quote": "Ratings maybe. Actually let me think about that, it could cause fights between vendors. Put it as a maybe.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "existing_setting",
+        "reason": "The product supports adding ratings as a filter through the 'Display Star Rating Filter' option in the 'Design Settings' under 'Search Results Pages'.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000056774-filter-by-star-rating"
+        ]
+      }
+    },
+    {
+      "id": "REQ-004",
+      "description": "Improve mobile usability",
+      "quote": "Most of our traffic is phones and it looks cramped. Buttons are tiny. Make it feel better on mobile.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention any updates or improvements specifically aimed at enhancing mobile usability for the Search - Post - Search Query and Search - Member - Search Query widgets. While there are mentions of improvements to the mobile display of certain modules and themes, the requirement is not clearly supported by the given information.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000002342-post-and-manage-reviews-from-members-perspective",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000078399-web-page-builder-how-tables-columns-and-rows-behave-on-mobile-devices",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093697-changelog-february-2020",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000102777-12-13-2024-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000106039-design-settings-homepage-primary-secondary-hero-content",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+        ]
+      }
+    },
+    {
+      "id": "REQ-005",
+      "description": "Ensure search results and vendor profile pages are mobile-friendly",
+      "quote": "The search results page and the vendor profile page.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not contain any specific information about the mobile-friendliness of search results and vendor profile pages. The sources mention mobile-friendly features like tables and reviews with photos, but do not address the requirement directly.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000025177-reviews-with-photos",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000061838-cookie-consent-tool-osano",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000073188-froala-editor-tables"
+        ]
+      }
+    },
+    {
+      "id": "REQ-006",
+      "description": "Add Facebook page link in the footer",
+      "quote": "Oh and we would like our Facebook page link in the footer, people keep asking where to find us.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the current status of the Facebook page link in the footer. Source [1] shows a Facebook icon with a link, but it is not clear if this link is in the footer or elsewhere. Sources [2] to [6] are about adding a Facebook feed to member profile pages and do not directly address the footer requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000019740-how-to-add-a-facebook-feed-to-member-profile-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000019749-guide-6-how-to-edit-main-menu-dropdown-links",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000096168-footer-code-html-snippet-of-website-footer",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab"
+        ]
+      }
+    },
+    {
+      "id": "REQ-007",
+      "description": "Consider adding AI to the search",
+      "quote": "Someone told me we should add AI to the search. I do not really know what that means but it sounds good.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the addition of AI to the search functionality. While there are mentions of AI in the context of generating content and tasks, there is no direct reference to AI being integrated into the search feature to meet the requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000034876-expanded-keyword-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108343-brilliant-directories-mcp-server",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109264-bd-butler-scheduled-ai-tasks-skills-and-routines"
+        ]
+      }
+    }
+  ],
+  "open_questions": [
+    "Is March a hard date for the launch?",
+    "What specific features or functionalities do you want to include in the AI search?",
+    "Do you have any specific requirements for handling typos or providing search suggestions?",
+    "How do you want to handle vendor disputes related to ratings?",
+    "Are there any other pages or sections of the site that need improvement?",
+    "Do you have any specific design or layout preferences for the mobile version?"
+  ],
+  "constraints": [
+    "We have a big vendor event in March, I would love it to be ready before that.",
+    "Kind of. It is not fixed, the event might move.",
+    "I do not want to spend much, we are small. Give me options."
+  ]
+}

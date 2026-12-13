@@ -1,0 +1,28 @@
+Consultant: Thanks for making time. Tell me what is going on with the directory.
+Client: So we have about 600 vendors listed and the site is live, but honestly the search is not great.
+Consultant: What goes wrong when someone searches?
+Client: People type a vendor name or a city and get random results. Customers complain they cannot find anyone near them.
+Consultant: So location matters most?
+Client: City for sure. Maybe price range too, I am not sure yet, some vendors would hate it.
+Consultant: Anything else for filtering?
+Client: Ratings maybe. Actually let me think about that, it could cause fights between vendors. Put it as a maybe.
+Consultant: Understood. What about phones?
+Client: Most of our traffic is phones and it looks cramped. Buttons are tiny. Make it feel better on mobile.
+Consultant: Is there a specific page that is worst?
+Client: The search results page and the vendor profile page.
+Client: Oh and we would like our Facebook page link in the footer, people keep asking where to find us.
+Consultant: Anything about how search should behave? Typos, suggestions?
+Client: Someone told me we should add AI to the search. I do not really know what that means but it sounds good.
+Consultant: Is that a must have?
+Client: No, nice to have. If it is expensive forget it.
+Consultant: Let us talk about timing and budget.
+Client: We have a big vendor event in March, I would love it to be ready before that.
+Consultant: Is March a hard date?
+Client: Kind of. It is not fixed, the event might move.
+Consultant: And budget?
+Client: I do not want to spend much, we are small. Give me options.
+Consultant: Who can test it?
+Client: My assistant Rina can test it on her phone.
+Client: Also our logo looks old, but that is a separate thing, ignore it for now.
+Consultant: Noted. I will come back with a scope and an estimate.
+Client: Great, thank you.

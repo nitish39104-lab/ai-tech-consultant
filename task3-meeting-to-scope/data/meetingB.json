@@ -1,0 +1,136 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "Implement guest checkout option",
+      "quote": "Too many steps. They have to create an account before paying. I want guest checkout.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "None of the provided sources directly address the implementation of a guest checkout option. The sources discuss customization of checkout URLs, payment gateway setup, and adding confidence boosters to the checkout page, but do not mention guest checkout functionality.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000010258-setting-up-verifone-as-your-payment-gateway",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000048091-how-to-add-confidence-boosters-to-checkout-sign-up-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000065513-how-to-prevent-and-minimize-unwanted-spam-sign-ups-to-free-membership-plans",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000077983-edit-checkout-pages-add-edit-remove-input-fields",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000077984-edit-checkout-pages-titles-text-language"
+        ]
+      }
+    },
+    {
+      "id": "REQ-002",
+      "description": "Show delivery charge earlier in the checkout process",
+      "quote": "Show the delivery charge earlier, not at the last step. Customers get annoyed.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not contain any information related to the delivery charge or its display in the checkout process. The sources cover various aspects such as lead matching, invoice details, digital product checkout, transaction history, and payment gateways, but none of them mention the requirement to show a delivery charge earlier in the checkout process.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000068749-guide-5-how-to-edit-public-pricing-page-the-join-page-",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000074107-settings-general-settings-search-settings",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription"
+        ]
+      }
+    },
+    {
+      "id": "REQ-003",
+      "description": "Send email confirmation to customer after order",
+      "quote": "When someone orders, they should get an email confirming it.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention sending an email confirmation to a customer after an order is placed. The sources discuss sending emails for verification, billing reminders, newsletters, and invoices, but none specifically address the requirement for sending an email confirmation to a customer after an order.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000004622-emails-send-newsletter-new-email-newsletter",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000021982-how-to-verify-a-listing",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000069276-billing-reminder-email-settings",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000090615-settings-domain-manager-emails-and-sender-authentication",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000105771-quick-create-wizard-create-invoice",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000107674-my-support-tickets"
+        ]
+      }
+    },
+    {
+      "id": "REQ-004",
+      "description": "Send email notification to the client when an order is shipped",
+      "quote": "And another when we ship it.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "None of the provided sources mention sending email notifications to clients when an order is shipped. The sources are related to billing, member reviews, and failed payment notifications, but not to order shipping notifications.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000040224-how-to-send-sms-notifications-to-members-when-they-receive-a-lead",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110341-settings-advanced-settings-sign-ups-billing"
+        ]
+      }
+    },
+    {
+      "id": "REQ-005",
+      "description": "Add payment methods: cards and UPI",
+      "quote": "Right now only bank transfer. I want cards and UPI. I heard Razorpay is good but my cousin says use Stripe, I do not know.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "existing_setting",
+        "reason": "The provided sources indicate that the product supports adding credit card payment methods. However, there is no explicit mention of supporting UPI payment methods. Therefore, the product partially supports the requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000011521-managing-member-credit-cards",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109071-how-to-cancel-a-brilliant-directories-subscription",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110466-bd-butler-ai-credits"
+        ]
+      }
+    },
+    {
+      "id": "REQ-006",
+      "description": "Show stock left for products",
+      "quote": "Also, can we show stock left, like only 3 left?",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not contain any information related to displaying the stock left for products. The sources are primarily about using stock images and managing digital products, not about inventory management or stock levels.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000002343-how-to-post-a-product",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046940-quick-edit-module-for-members",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000057707-sell-digital-products-services",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000096277-using-stock-images-photos-by-pexels-pixabay-unsplash-stock-icons-and-giphy"
+        ]
+      }
+    },
+    {
+      "id": "REQ-007",
+      "description": "Add refund button for orders",
+      "quote": "Please do not make it complicated.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention a 'refund button' for orders in a general context. However, they do mention a 'Refund Payment' option in the context of invoice actions. It is unclear if this 'Refund Payment' is the same as the 'refund button' for orders as specified in the requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000043027-setting-up-payfast-south-africa-as-your-payment-gateway",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046232-finance-transaction-history",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000069505-how-to-edit-update-subscriptions-for-members-with-recurring-subscriptions",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000567728-how-do-i-cancel-payment-subscriptions-orders",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000674165-how-refunds-work"
+        ]
+      }
+    }
+  ],
+  "open_questions": [
+    "Who will pay the provider fees?",
+    "Do you have an existing account with a payment provider?",
+    "Do you want to open a new account with a payment provider?"
+  ],
+  "constraints": [
+    "Too many steps. They have to create an account before paying. I want guest checkout.",
+    "Before Diwali season sales start in October ideally, but I am flexible if it costs less.",
+    "Around fifty thousand rupees, maybe a bit more if it is worth it."
+  ]
+}

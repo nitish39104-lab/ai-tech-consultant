@@ -1,0 +1,94 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "Improve search functionality on the directory",
+      "quote": "The search on our directory isn't great. People can't find vendors.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention improvements to the search functionality in a way that directly supports the requirement. While there are updates and settings related to search, they do not clearly indicate enhancements to the search functionality as required.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000033479-08-04-17-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000034876-expanded-keyword-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000043606-settings-design-settings-index",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000102777-12-13-2024-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103667-02-28-2025-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search"
+        ]
+      }
+    },
+    {
+      "id": "REQ-002",
+      "description": "Add filtering options",
+      "quote": "What would they want to filter by? City for sure. Maybe ratings, not sure yet.",
+      "status": "unclear",
+      "verified": false,
+      "feasibility": {
+        "category": "partial",
+        "reason": "The product supports multiple filtering options, such as multi-option filters, star rating filter, access filter, and event filters. However, it does not explicitly mention a general filtering option that can be applied across different search contexts or pages as required.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000002335-how-to-post-an-event",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000047120-content-web-page-builder",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000056774-filter-by-star-rating",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters"
+        ]
+      }
+    },
+    {
+      "id": "REQ-003",
+      "description": "Include Facebook link in the footer",
+      "quote": "Also we want our Facebook link in the footer.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly state whether the Facebook link is included in the footer. However, based on the information provided, it seems that the Facebook link is included in the footer as it is part of the social media links section. However, there is no explicit confirmation.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046628-design-settings-footer-design",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000096168-footer-code-html-snippet-of-website-footer",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab"
+        ]
+      }
+    },
+    {
+      "id": "REQ-004",
+      "description": "Improve mobile responsiveness",
+      "quote": "And it should look better on phones.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the requirement for improving mobile responsiveness. While there are mentions of front-end optimization and mobile preloader, these do not directly address the need for improving the overall responsiveness of the mobile interface. The sources focus more on perceived page speed and bandwidth usage rather than the general responsiveness of the mobile interface.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+        ]
+      }
+    },
+    {
+      "id": "REQ-005",
+      "description": "Deadline",
+      "quote": "We need it before the March event.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The requirement for 'Deadline' is not clearly defined in the provided sources. The sources mention scheduled tasks, API request limits, and timeout references, but do not specify a deadline for tasks or actions. More context or details are needed to determine if the product supports the requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000107806-bd-butler",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109264-bd-butler-scheduled-ai-tasks-skills-and-routines"
+        ]
+      }
+    }
+  ],
+  "open_questions": [
+    "What specific filters would you like to implement besides city and ratings?",
+    "Are there any other features or functionalities you would like to add to the directory?",
+    "Can you provide more details on the current directory's search issues?",
+    "What specific design changes are you envisioning for the mobile version?",
+    "Do you have a specific template or design in mind for the Facebook link in the footer?",
+    "Can you provide more context on the March event and how this project fits into your overall strategy?"
+  ]
+}

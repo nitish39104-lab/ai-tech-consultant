@@ -1,0 +1,143 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "Improve search functionality to show relevant results based on vendor name and city.",
+      "quote": "People type a vendor name or a city and get random results. Customers complain they cannot find anyone near them.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the ability to filter search results based on vendor name and city. While source [1] discusses location cities, it is primarily for generating city-specific browse pages and filtering by location, not for search functionality. Sources [2], [3], [4], [5], and [6] do not directly address the requirement of showing relevant results based on vendor name and city. Therefore, it is unclear from the given information whether the product already supports the requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108125-api-reference-location-cities",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000682639-google-maps-api-features-functions-and-key-considerations"
+        ]
+      }
+    },
+    {
+      "id": "REQ-002",
+      "description": "Add location filtering by city.",
+      "quote": "City for sure.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "partial",
+        "reason": "The sources indicate that the system supports location-based filtering, specifically by city, through the `location_cities` table and related APIs. However, the requirement for 'Add location filtering by city' is not explicitly stated to be implemented in the user interface or search functionality. The APIs and reference data suggest that the backend supports city-based filtering, but the frontend or search filters might not be configured to utilize this data. Therefore, while the backend supports the requirement, the frontend might need additional implementation to enable city-based filtering.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108125-api-reference-location-cities"
+        ]
+      }
+    },
+    {
+      "id": "REQ-003",
+      "description": "Consider adding price range filtering.",
+      "quote": "Maybe price range too, I am not sure yet, some vendors would hate it.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the addition of price range filtering for a specific post type or feature. The sources discuss the editing of price sliders and minimum/maximum values for certain post types, but do not indicate that the product already supports price range filtering as a requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000032539-edit-the-min-max-value-of-price-sliders",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000053202-content-edit-post-settings"
+        ]
+      }
+    },
+    {
+      "id": "REQ-004",
+      "description": "Add vendor ratings as a filter.",
+      "quote": "Ratings maybe. Actually let me think about that, it could cause fights between vendors. Put it as a maybe.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "existing_setting",
+        "reason": "The product already supports filtering by star rating as a requirement. This is evident from the following sources: [3], [5], and [6]. Specifically, the Star Rating Filter is available in the search results, and the option to enable the Display Star Rating Filter is present in the settings. Additionally, the Overall rating filter in the interactions section allows users to select specific star ratings to filter reviews.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000056774-filter-by-star-rating"
+        ]
+      }
+    },
+    {
+      "id": "REQ-005",
+      "description": "Improve mobile usability by making buttons larger and more user-friendly.",
+      "quote": "Most of our traffic is phones and it looks cramped. Buttons are tiny. Make it feel better on mobile.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention making buttons larger or improving mobile usability through button size or design. Source [2] and [3] mention larger elements but not specifically in the context of buttons. Source [4] and [6] are about button colors but not their size. Source [5] is a changelog and does not provide specific details about button sizes or mobile usability improvements.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046630-design-settings-button-colors",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093697-changelog-february-2020",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108546-setup-wizard-website-ai-logo-generator"
+        ]
+      }
+    },
+    {
+      "id": "REQ-006",
+      "description": "Enhance the search results page and vendor profile page.",
+      "quote": "The search results page and the vendor profile page.",
+      "status": "confirmed",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not clearly indicate whether the product supports enhancing the search results page and vendor profile page as required. The sources discuss settings and changes related to search results pages and member profile pages, but do not explicitly state if these enhancements are available or how they can be implemented.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000002518-adding-seo-content-to-a-specific-member-search-results-page-turn-dynamic-pages-into-static-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093649-changelog-december-2015"
+        ]
+      }
+    },
+    {
+      "id": "REQ-007",
+      "description": "Add a link to the company's Facebook page in the footer.",
+      "quote": "Also our Facebook page link in the footer, people keep asking where to find us.",
+      "status": "confirmed",
+      "verified": false,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention the presence or absence of a Facebook link in the footer. Source [4] provides a list of social media profile links that could be added to the website, but it does not specify where these links are placed. Sources [1] and [6] focus on adding a Facebook feed to member profile pages, not the website footer.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000019740-how-to-add-a-facebook-feed-to-member-profile-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000096168-footer-code-html-snippet-of-website-footer",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab"
+        ]
+      }
+    },
+    {
+      "id": "REQ-008",
+      "description": "Consider adding AI to the search functionality.",
+      "quote": "Someone told me we should add AI to the search. I do not really know what that means but it sounds good.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "None of the provided sources directly mention the integration of AI into the search functionality. The sources discuss keyword search, custom field exclusion, and AI-generated content for blog articles, but do not address the specific requirement of adding AI to the search functionality.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000034876-expanded-keyword-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000071871-my-members-smart-lists",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000106505-quick-create-wizard-create-web-page",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108343-brilliant-directories-mcp-server",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109264-bd-butler-scheduled-ai-tasks-skills-and-routines"
+        ]
+      }
+    }
+  ],
+  "open_questions": [
+    "Is location filtering by city a must-have or can it be optional?",
+    "Do you want to implement price range filtering, or should we skip it for now?",
+    "Is vendor ratings filtering a must-have or should we skip it for now?",
+    "Is March a hard deadline for the project, or is it flexible?",
+    "What budget options do you have in mind for this project?",
+    "Who else can test the changes on the mobile version?",
+    "Do you have any specific requirements for handling typos or providing search suggestions?"
+  ]
+}

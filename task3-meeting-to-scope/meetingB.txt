@@ -1,0 +1,26 @@
+Consultant: Hi, tell me about the shop and what you need.
+Client: We sell handmade candles online. Checkout is a mess, people abandon it.
+Consultant: What happens at checkout?
+Client: Too many steps. They have to create an account before paying. I want guest checkout.
+Consultant: Anything else on the checkout page?
+Client: Show the delivery charge earlier, not at the last step. Customers get annoyed.
+Consultant: And notifications?
+Client: When someone orders, they should get an email confirming it. And another when we ship it.
+Consultant: Do you have an email set up for that now?
+Client: Only a shared inbox. I send things by hand, which is why I want this automated.
+Consultant: Payments?
+Client: Right now only bank transfer. I want cards and UPI. I heard Razorpay is good but my cousin says use Stripe, I do not know.
+Consultant: Who pays the provider fees?
+Client: Not sure. I assumed you handle it? Let us figure that out.
+Consultant: Any existing accounts with a provider?
+Client: No. I will need help opening one.
+Client: Also, can we show stock left, like only 3 left?
+Consultant: Is that a must have?
+Client: Would be nice. Not urgent.
+Consultant: Timeline?
+Client: Before Diwali season sales start in October ideally, but I am flexible if it costs less.
+Consultant: Budget?
+Client: Around fifty thousand rupees, maybe a bit more if it is worth it.
+Client: Oh and refunds, we need a refund button for orders.
+Consultant: I will write that as a separate item since it touches payments.
+Client: Fine. Please do not make it complicated.

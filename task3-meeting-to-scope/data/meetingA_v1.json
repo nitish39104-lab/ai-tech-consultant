@@ -1,0 +1,247 @@
+{
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "description": "600 vendors listed on the site",
+      "quote": "So we have about 600 vendors listed and the site is live, but honestly the search is not great.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "None of the provided sources mention the number of vendors listed on the site. The sources are related to database tables, cookie consent tools, design settings, and CSS stylesheets, but do not provide information about the number of vendors.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000061838-cookie-consent-tool-osano",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000078952-design-settings-homepage-hero-background-image",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000085676-description-of-each-data-table-under-directory-database",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000559709-how-to-override-and-edit-default-css-stylesheets"
+        ]
+      }
+    },
+    {
+      "id": "REQ-002",
+      "description": "Search functionality issues",
+      "quote": "People type a vendor name or a city and get random results. Customers complain they cannot find anyone near them.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention any issues with the search functionality. While there are updates and fixes related to search functionality, they do not indicate any specific issues that need to be addressed. The sources focus more on enhancements and fixes rather than issues.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000033828-08-11-17-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000041021-02-09-18-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000043606-settings-design-settings-index",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000104072-04-04-2025-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search"
+        ]
+      }
+    },
+    {
+      "id": "REQ-003",
+      "description": "Location-based filtering",
+      "quote": "So location matters most?",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "While sources [1] and [6] mention location-based filtering, source [2] does not provide clear information. Sources [3], [4], and [5] do not mention location-based filtering at all. More information is needed to determine if the product supports location-based filtering.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000045203-detect-visitor-locations",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000100253-instant-business-data",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000101333-identifying-sources-of-bandwidth-usage-with-awstats",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters"
+        ]
+      }
+    },
+    {
+      "id": "REQ-004",
+      "description": "Price range filtering",
+      "quote": "Maybe price range too, I am not sure yet, some vendors would hate it.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "partial",
+        "reason": "The sources indicate that the product supports price range filtering through the use of price sliders for certain post types, such as Properties and Classifieds. However, the requirement is not explicitly stated to be limited to these post types. Therefore, it is unclear if the product supports price range filtering for all post types or only specific ones.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000032539-edit-the-min-max-value-of-price-sliders",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000053202-content-edit-post-settings"
+        ]
+      }
+    },
+    {
+      "id": "REQ-005",
+      "description": "Ratings filtering",
+      "quote": "Ratings maybe. Actually let me think about that, it could cause fights between vendors. Put it as a maybe.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "existing_setting",
+        "reason": "The product supports ratings filtering through a star rating filter option. This is evident from the following sources: [1], [2], [3], [4], [5], and [6]. Specifically, the product allows users to filter search results based on the overall star rating of the reviews, as described in [1], [4], and [6]. Additionally, the filter can be enabled and configured through the settings, as detailed in [5].",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000056774-filter-by-star-rating"
+        ]
+      }
+    },
+    {
+      "id": "REQ-006",
+      "description": "Mobile optimization",
+      "quote": "Most of our traffic is phones and it looks cramped. Buttons are tiny. Make it feel better on mobile.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "While the sources mention a 'Mobile Preloader' feature, the requirement for mobile optimization is not clearly defined. The Mobile Preloader feature described seems to address perceived page speed and initial load times for mobile devices, but it does not provide information on whether the product supports full mobile optimization, such as responsive design, touch-friendly interfaces, or other mobile-specific features.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000084601-optimizing-website-performance",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110338-settings-advanced-settings-global"
+        ]
+      }
+    },
+    {
+      "id": "REQ-007",
+      "description": "Specific pages needing improvement",
+      "quote": "The search results page and the vendor profile page.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The requirement for 'specific pages needing improvement' is not clearly defined in the provided sources. The sources mention various features and settings but do not specify which pages require improvement or what kind of improvements are needed.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046627-design-settings-search-results-pages",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000054624-hiding-banner-ads-on-a-specific-static-page",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000100266-member-tags-tag-groups",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests"
+        ]
+      }
+    },
+    {
+      "id": "REQ-008",
+      "description": "Facebook page link in footer",
+      "quote": "Oh and we would like our Facebook page link in the footer, people keep asking where to find us.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly state that a Facebook page link is included in the footer. However, source [3] suggests that social media profile links can be added to the footer, and source [6] shows an example of social media icons in the footer. It is unclear if this includes a Facebook page link specifically.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab"
+        ]
+      }
+    },
+    {
+      "id": "REQ-009",
+      "description": "Search behavior enhancements",
+      "quote": "Someone told me we should add AI to the search. I do not really know what that means but it sounds good.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention search behavior enhancements. While there are settings related to search and loading of results, they do not directly address the requirement for search behavior enhancements. More specific information or a direct reference to search behavior enhancements is needed.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000034876-expanded-keyword-search",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000035436-insta-load-search-results",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000046951-interactions-member-reviews",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000100266-member-tags-tag-groups",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000110342-settings-advanced-settings-search"
+        ]
+      }
+    },
+    {
+      "id": "REQ-010",
+      "description": "AI search functionality",
+      "quote": "Is that a must have?",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The provided sources do not explicitly mention AI search functionality. While there is a predictive keyword search feature, it is not specified whether this uses AI. The sources also discuss AI credits, but these are related to AI interactions rather than search functionality.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103849-my-members-search-members-search-filters",
+          "https://support.brilliantdirectories.com/support/solutions/articles/5000657865-predictive-keyword-search"
+        ]
+      }
+    },
+    {
+      "id": "REQ-011",
+      "description": "March 2023 deadline",
+      "quote": "We have a big vendor event in March, I would love it to be ready before that.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The requirement 'March 2023 deadline' is not clearly defined in the provided sources. The sources list multiple changelogs for March 2023, but do not specify a deadline for any particular feature or requirement.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093072-03-31-2023-software-updates",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093735-changelog-march-2023"
+        ]
+      }
+    },
+    {
+      "id": "REQ-012",
+      "description": "March 2023 deadline flexibility",
+      "quote": "Is March a hard date?",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "The requirement is not clear regarding the product or system it is referring to. The sources provided are changelogs and feature descriptions for various systems and APIs, but none of them specifically mention a March 2023 deadline or any flexibility related to that deadline. Therefore, it is unclear whether the product already supports the requirement or not.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093647-changelog-september-2015",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093722-changelog-march-2022",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000093735-changelog-march-2023",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000105231-changelog-june-2025"
+        ]
+      }
+    },
+    {
+      "id": "REQ-013",
+      "description": "Budget constraints",
+      "quote": "And budget? I do not want to spend much, we are small. Give me options.",
+      "status": "unclear",
+      "verified": false,
+      "feasibility": {
+        "category": "needs_clarification",
+        "reason": "None of the provided sources directly address budget constraints related to the requirement. The sources discuss image settings, membership plans, and Google Maps usage, but do not provide information on how to manage or set budget constraints for the system itself.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000049272-finance-membership-plans-profile-page",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000049274-finance-membership-plans-search-visibility",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000078956-design-settings-section-settings",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000086439-set-up-pretty-urls-with-google-maps",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108119-api-reference-image-settings",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000108127-api-reference-universal-search-cache"
+        ]
+      }
+    },
+    {
+      "id": "REQ-014",
+      "description": "Testing",
+      "quote": "My assistant Rina can test it on her phone.",
+      "status": "unclear",
+      "verified": true,
+      "feasibility": {
+        "category": "partial",
+        "reason": "The product supports testing in specific areas such as transaction labels, API testing, speed tests, and structured data testing. However, it does not explicitly mention a general testing framework or tool that can be used across the board for all functionalities. The support for testing is fragmented across different features and not a unified testing solution.",
+        "sources": [
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000080237-getting-stripe-credentials-existing-account",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000088887-api-overview-and-testing-the-api-from-admin-area",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000103985-understanding-and-editing-schema-markup-in-brilliant-directories",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000106813-directoryup-com-subdomain-test-credentials",
+          "https://support.brilliantdirectories.com/support/solutions/articles/12000109762-settings-domain-manager-speed-tests"
+        ]
+      }
+    }
+  ],
+  "open_questions": [
+    "What specific issues are users facing with the current search functionality?",
+    "How important is location-based filtering?",
+    "What is the current state of price range filtering, and how critical is it?",
+    "How do you plan to handle vendor disputes related to ratings?",
+    "What specific elements on the search results and vendor profile pages need improvement?",
+    "What is the current state of the Facebook page link, and how should it be integrated?",
+    "What are the exact requirements for the AI search functionality?",
+    "Is the March 2023 deadline a hard requirement, or is it flexible?",
+    "What is the budget range you are considering for this project?",
+    "What specific elements of the site need to be tested, and how will testing be conducted?",
+    "What is the current state of the logo, and how urgent is it to update it?"
+  ]
+}

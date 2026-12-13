@@ -1,0 +1,22 @@
+requirement,task,low,likely,high,assumption
+REQ-001,Configure guest checkout option,4.0,6.0,8.0,Assuming the platform supports guest checkout as an option.
+REQ-001,Test guest checkout,2.0,3.0,4.0,Assuming the platform's testing tools are available and sufficient.
+REQ-002,Identify and modify checkout process,4.0,6.0,8.0,Current checkout process needs to be modified to show delivery charge earlier.
+REQ-002,Update UI/UX for delivery charge display,2.0,3.0,4.0,UI/UX changes are needed to display the delivery charge clearly.
+REQ-002,Test checkout process with delivery charge,2.0,3.0,4.0,Testing the modified checkout process to ensure delivery charge is displayed correctly.
+REQ-003,Configure email template,2.0,3.0,4.0,Email template exists or can be created based on standard templates.
+REQ-003,Integrate email sending functionality,3.0,5.0,7.0,Email sending functionality is available in the current system or can be integrated with minimal effort.
+REQ-003,Test email confirmation,1.0,2.0,3.0,Test environment is available and set up.
+REQ-004,Configure email notification settings,2.0,4.0,6.0,Assuming access to email service provider settings.
+REQ-004,Customize email template,2.0,3.0,4.0,Assuming basic email template editing skills.
+REQ-004,Test email notification,1.0,2.0,3.0,Assuming access to test email addresses.
+REQ-005,Configure payment gateway settings,4.0,6.0,8.0,Using Stripe as the payment gateway based on client preference.
+REQ-005,Integrate UPI payment method,4.0,6.0,8.0,UPI integration is similar to card integration.
+REQ-005,Test payment methods,2.0,3.0,4.0,Testing both card and UPI payments.
+REQ-006,Research and plan stock management implementation,2.0,4.0,6.0,We will integrate a third-party stock management plugin.
+REQ-006,Configure stock management plugin,4.0,8.0,12.0,The plugin requires basic configuration and integration with the existing site.
+REQ-006,Update product pages to display stock levels,2.0,4.0,6.0,This involves modifying existing templates or creating new ones.
+REQ-006,Test stock management and display,2.0,4.0,6.0,"Testing includes verifying stock levels, updating stock, and checking display."
+REQ-007,Identify eligible orders for refund,2.0,4.0,6.0,Orders within 30 days of purchase are eligible for refund.
+REQ-007,Add 'Refund' button to order details page,4.0,6.0,8.0,The button will be styled similarly to other action buttons.
+REQ-007,Configure button to redirect to payment gateway,4.0,6.0,8.0,The payment gateway URL is provided by the client.
